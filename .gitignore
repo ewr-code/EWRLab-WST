@@ -1,0 +1,43 @@
+k# ─────────────────────────────────────────────────────────────────────────────
+# EWRLAB Smoke Suite – .gitignore
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Environment & secrets
+.env
+ewrlab_id_rsa
+ewrlab_id_rsa.pub
+*.pem
+*.key
+
+# SSH results (generated at runtime)
+ewrlab_ssh_results.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Playwright
+playwright-report/
+test-results/
+
+# HTML reports (generated at runtime)
+*-*.html
+
+# pytest cache
+.pytest_cache/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
